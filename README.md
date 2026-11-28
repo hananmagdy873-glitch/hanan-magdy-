@@ -1,17 +1,14 @@
-```markdown
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14213D,100:00B4D8&height=200&section=header&text=Hanan%20Magdy&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Programmer%20%7C%20Robotics%20%7C%20AI%20%7C%20Machine%20Learning&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250"/>
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="40%"/>
 
 ### Hey there, I'm Hanan Magdy 👋
 
-💻 Programmer | 🤖 Robotics Enthusiast | 🧠 AI & ML Explorer
+**Programmer | Robotics Enthusiast | AI & Machine Learning Explorer**
 
-*Building, learning, and turning ideas into code.*
-
-<br>
+*Learning, building, and turning ideas into code.*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=00B4D8&label=PROFILE+VIEWS)
 
@@ -21,21 +18,17 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="200" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Robot.png"/>
-
 - 🎓 Computer Science student.
-- 💻 Programmer passionate about technology and problem-solving.
-- 🤖 Interested in Robotics, Artificial Intelligence, and Machine Learning.
+- 💻 Programmer interested in software development and problem-solving.
+- 🤖 Passionate about Robotics, Artificial Intelligence, and Machine Learning.
 - ⚡ Exploring Embedded Systems, Microprocessors, and Real-Time Systems.
-- 🧠 Learning how intelligent systems work and how to build them.
+- 🧠 Interested in combining software, electronics, and intelligent systems.
 - 🌱 Always learning, experimenting, and building new things.
-- 🎯 My goal is to build intelligent systems that interact with the real world.
-
-<br clear="both"/>
+- 🎯 Aspiring to build intelligent systems that interact with the real world.
 
 ---
 
-## 🚀 Technologies & Tools
+## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
@@ -55,7 +48,6 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=flat&logo=scikitlearn&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat&logo=pytorch&logoColor=white)
 
 ### 🤖 Robotics & Embedded Systems
 
@@ -64,7 +56,7 @@
 ![Microprocessors](https://img.shields.io/badge/Microprocessors-14213D?style=flat&logo=intel&logoColor=white)
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-264B96?style=flat&logo=freertos&logoColor=white)
 
-### ⚙️ Tools I Use
+### ⚙️ Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -74,14 +66,14 @@
 
 ---
 
-## 🧩 What I Work With
+## 🧩 About My Skills
 
 ```python
 class HananMagdy:
 
-    languages = ["C", "C++", "Java", "Python", "JavaScript"]
+    languages = ["C", "C++", "Java", "Python"]
 
-    web = ["HTML", "CSS", "JavaScript"]
+    web_development = ["HTML", "CSS", "JavaScript"]
 
     interests = [
         "Robotics",
@@ -104,7 +96,7 @@ class HananMagdy:
 
 ---
 
-## 🔭 Areas of Interest
+## 🚀 Areas of Interest
 
 <table>
 <tr>
@@ -112,31 +104,30 @@ class HananMagdy:
 
 ### 🤖 Robotics
 
-Exploring robots, sensors, automation, and intelligent systems that interact with the real world.
+Exploring robotics, sensors, automation, and intelligent systems.
 
 </td>
 <td width="50%" align="center">
 
 ### 🧠 Artificial Intelligence
 
-Interested in AI concepts, intelligent algorithms, and making machines learn and think.
+Interested in intelligent algorithms and AI-powered systems.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
 
 ### 📊 Machine Learning
 
-Learning model training, optimization, neural networks, and data-driven problem solving.
+Learning model training, optimization, neural networks, and data-driven solutions.
 
 </td>
 <td width="50%" align="center">
 
 ### ⚡ Embedded Systems
 
-Working with low-level programming, microprocessors, real-time systems, and hardware interaction.
+Exploring microprocessors, embedded programming, hardware interaction, and real-time systems.
 
 </td>
 </tr>
@@ -146,20 +137,20 @@ Working with low-level programming, microprocessors, real-time systems, and hard
 
 ## 📌 Featured Projects
 
-<!-- Replace these with your actual project links -->
+<!-- Add your actual project links and names here -->
 
 <div align="center">
 
-<a href="YOUR_PROJECT_LINK">
-<img src="https://img.shields.io/badge/🤖_Robotics_Projects-Explore-00B4D8?style=for-the-badge"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/🤖_Robotics_Projects-00B4D8?style=for-the-badge"/>
 </a>
 
-<a href="YOUR_PROJECT_LINK">
-<img src="https://img.shields.io/badge/🧠_AI_&_ML_Projects-Explore-8A2BE2?style=for-the-badge"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/🧠_AI_&_ML_Projects-8A2BE2?style=for-the-badge"/>
 </a>
 
-<a href="YOUR_PROJECT_LINK">
-<img src="https://img.shields.io/badge/💻_Software_Projects-Explore-14213D?style=for-the-badge"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/💻_Software_Projects-14213D?style=for-the-badge"/>
 </a>
 
 </div>
@@ -170,11 +161,11 @@ Working with low-level programming, microprocessors, real-time systems, and hard
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br><br>
+<br/><br/>
 
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
 
@@ -192,45 +183,31 @@ Working with low-level programming, microprocessors, real-time systems, and hard
 
 ---
 
-## 🐍 Contribution Snake
+## 💭 Code Cycle
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25%"/>
+
+<br/>
+
+**Code → Debug → Learn → Break Something → Fix It → Repeat ♻️**
 
 </div>
 
 ---
 
-## 💡 Developer Life
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/13HgwGswa2v2U/giphy.gif" width="220"/>
-
-<br>
-
-```text
-Eat   →  Code   →  Debug   →  Learn
-  ↑                            ↓
-Improve  ←  Experiment  ←  Build
-```
-
-</div>
-
----
-
-## 🎯 Current Focus
+## 🎯 Currently Focused On
 
 <div align="center">
 
 🤖 Exploring Robotics
 
-🧠 Learning AI & Machine Learning
+🧠 AI & Machine Learning
 
-⚡ Developing Embedded Systems skills
+⚡ Embedded Systems
 
-💻 Building projects and improving my coding skills
+💻 Building projects & improving problem-solving
 
 </div>
 
@@ -244,8 +221,6 @@ Improve  ←  Experiment  ←  Build
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your social links here -->
-
 </div>
 
 ---
@@ -257,4 +232,3 @@ Improve  ←  Experiment  ←  Build
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:14213D,100:0D1117&height=100&section=footer"/>
 
 </div>
-```
