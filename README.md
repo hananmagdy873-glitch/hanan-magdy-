@@ -1,9 +1,8 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14213D,100:00B4D8&height=200&section=header&text=Hanan%20Magdy&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Programmer%20%7C%20Robotics%20%7C%20AI%20%7C%20Machine%20Learning&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="40%"/>
+<br/>
 
 ### Hey there, I'm Hanan Magdy 👋
 
@@ -18,12 +17,12 @@
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science student.
-- 💻 Programmer interested in software development and problem-solving.
-- 🤖 Passionate about Robotics, Artificial Intelligence, and Machine Learning.
+- 💻 Programmer passionate about coding and problem-solving.
+- 🤖 Interested in Robotics, Artificial Intelligence, and Machine Learning.
 - ⚡ Exploring Embedded Systems, Microprocessors, and Real-Time Systems.
 - 🧠 Interested in combining software, electronics, and intelligent systems.
 - 🌱 Always learning, experimenting, and building new things.
-- 🎯 Aspiring to build intelligent systems that interact with the real world.
+- 🎯 My goal is to build intelligent systems that interact with the real world.
 
 ---
 
@@ -114,12 +113,13 @@ Interested in intelligent algorithms and AI-powered systems.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
 ### 📊 Machine Learning
 
-Learning model training, optimization, neural networks, and data-driven solutions.
+Learning optimization, neural networks, and data-driven solutions.
 
 </td>
 <td width="50%" align="center">
@@ -134,20 +134,20 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 
 ---
 
-## 📌 Featured Projects
+## 📂 Projects
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/🤖_Robotics_Projects-00B4D8?style=for-the-badge"/>
+<a href="https://github.com/hananmagdy873-glitch">
+<img src="https://img.shields.io/badge/Robotics_Projects-00B4D8?style=for-the-badge&logo=robot&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/🧠_AI_&_ML_Projects-8A2BE2?style=for-the-badge"/>
+<a href="https://github.com/hananmagdy873-glitch">
+<img src="https://img.shields.io/badge/AI_&_ML_Projects-8A2BE2?style=for-the-badge&logo=brain&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/💻_Software_Projects-14213D?style=for-the-badge"/>
+<a href="https://github.com/hananmagdy873-glitch">
+<img src="https://img.shields.io/badge/Software_Projects-14213D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -158,13 +158,13 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hananmagdy873-glitch&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hananmagdy873-glitch&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=hananmagdy873-glitch&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -174,7 +174,7 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hananmagdy873-glitch&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
@@ -214,7 +214,7 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/hananmagdy873-glitch">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -229,4 +229,3 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:14213D,100:0D1117&height=100&section=footer"/>
 
 </div>
-```
