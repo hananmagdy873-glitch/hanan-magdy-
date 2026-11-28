@@ -1,4 +1,5 @@
- <div align="center">
+```markdown
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14213D,100:00B4D8&height=200&section=header&text=Hanan%20Magdy&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Programmer%20%7C%20Robotics%20%7C%20AI%20%7C%20Machine%20Learning&descAlignY=58&descSize=17" width="100%"/>
 
@@ -9,8 +10,6 @@
 **Programmer | Robotics Enthusiast | AI & Machine Learning Explorer**
 
 *Learning, building, and turning ideas into code.*
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=00B4D8&label=PROFILE+VIEWS)
 
 </div>
 
@@ -32,16 +31,10 @@
 
 ### 💻 Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599c?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599c?style=flat&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-### 🌐 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ### 🧠 AI & Machine Learning
 
@@ -63,6 +56,12 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+
+### 🌐 Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ---
 
@@ -136,8 +135,6 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 ---
 
 ## 📌 Featured Projects
-
-<!-- Add your actual project links and names here -->
 
 <div align="center">
 
@@ -232,3 +229,4 @@ Exploring microprocessors, embedded programming, hardware interaction, and real-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:14213D,100:0D1117&height=100&section=footer"/>
 
 </div>
+```
